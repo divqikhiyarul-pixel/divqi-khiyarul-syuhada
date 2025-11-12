@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Daftar Seminar TA</title>
+<style>
+/* Kode CSS di sini */
+</style>
+</head>
+<body>
+
+<h1>Form Daftar Seminar TA</h1>
+<form>
+  <div class="container">
+    <div class="left-column">
+      <label for="nim">NIM:</label>
+      <input type="text" id="nim" name="nim"><br><br>
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama"><br><br>
+      <label for="prodi">Prodi:</label>
+      <select id="prodi" name="prodi">
+        <option value="sistem_informasi">Sistem Informasi</option>
+      </select><br><br>
+      <label for="tanggal">Tanggal Seminar:</label>
+      <input type="date" id="tanggal" name="tanggal"><br><br>
+      <label for="jam">Jam Seminar:</label>
+      <input type="time" id="jam" name="jam"><br><br>
+      <label for="ruangan">Ruangan:</label>
+      <input type="text" id="ruangan" name="ruangan"><br><br>
+    </div>
+    <div class="right-column">
+      <label for="judul">Judul TA:</label>
+      <textarea id="judul" name="judul"></textarea><br><br>
+      <label for="seminar">Seminar:</label>
+      <select id="seminar" name="seminar">
+        <option value="proposal">Proposal</option>
+      </select><br><br>
+      <label for="pembimbing">Pembimbing:</label>
+      <select id="pembimbing" name="pembimbing">
+        <option value="sirojul">Sirojul Munir S.SI, M.KOM</option>
+      </select><br><br>
+      <label for="penguji1">Penguji 1:</label>
+      <select id="penguji1" name="penguji1">
+        <option value="ahmad">Ahmad Rio M.SI</option>
+      </select><br><br>
+      <label for="penguji2">Penguji 2:</label>
+      <select id="penguji2" name="penguji2">
+        <option value="amalia">Amalia Rahmah M.T</option>
+      </select><br><br>
+    </div>
+  </div>
+  <button type="submit">Update</button>
+  <button type="reset">Hapus</button>
+</form>
+
+</body>
+</html>
